@@ -1,2 +1,2 @@
 # ChatBot
-Chat bot for GryphBr
+Chat bot for GrakenBr
